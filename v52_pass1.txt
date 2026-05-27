@@ -1,0 +1,4 @@
+def _make_pass1_user(sample):
+    premises = sample["premises-NL"]
+    numbered_p = "\n".join(f"Premise {i+1}: {p}" for i, p in enumerate(premises))
+    return f"Hay hinh thuc hoa cac tien de sau.\n\n=== PREMISES ===\n{numbered_p}"
